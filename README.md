@@ -33,7 +33,6 @@ More projects are available in my [repositories](https://github.com/mTamjeedhuss
 ## Connect
 
 - **GitHub:** [@mTamjeedhussain67](https://github.com/mTamjeedhussain67)
-- **LinkedIn:** [Add your LinkedIn profile URL]
 
 ---
 
